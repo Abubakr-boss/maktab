@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mening sahifam</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #2ecc71;
+      color: #1f2d1f;
+    }
+    h1 {
+      text-align: center;
+      padding: 20px 10px;
+      margin: 0;
+    }
+    .section {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      align-items: center;
+    }
+    .section img {
+      width: 45%;
+      max-width: 400px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .text {
+      width: 55%;
+      background: rgba(255,255,255,0.8);
+      padding: 15px;
+      border-radius: 12px;
+    }
+    .reverse {
+      flex-direction: row-reverse;
+    }
+    .video {
+      padding: 20px;
+      text-align: center;
+    }
+    iframe {
+      width: 90%;
+      max-width: 560px;
+      height: 315px;
+      border-radius: 12px;
+    }
+    .caption {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Mening sahifam</h1>
+
+  <!-- Futbol bo‘limi -->
+  <div class="section">
+    <img src="https://img.olympics.com/images/image/private/t_s_pog_staticContent_hero_lg_2x/f_auto/primary/hp4fogkmz6tplnsu3mix" alt="Futbol rasmi" />
+    <div class="text">
+      <h2>Futbol</h2>
+      <p>Futbol — dunyodagi eng mashhur sport turlaridan biri. U jamoaviy o‘yin bo‘lib, tezkorlik, jamoa bilan ishlash va strategiyani talab qiladi.</p>
+    </div>
+  </div>
+
+  <!-- Tennis bo‘limi -->
+  <div class="section reverse">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSItA5FrENqA_JWGGUTGnFQhFaKBo-_dWJJPp97eU3L5aBpniEn3PrGniqdvdpJgvpuhOm4uLhw9CeSTd8mQNXFBdBfv5yQq06Q1xf8Tw&s=10" alt="Tennis rasmi" />
+    <div class="text">
+      <h2>Tennis</h2>
+      <p>Tennis — individual sport turi bo‘lib, aniqlik va chidamlilik muhim ahamiyatga ega. Bu sport tanani chiniqtiradi va diqqatni oshiradi.</p>
+    </div>
+  </div>
+
+  <!-- Video -->
+  <div class="video">
+    <a href="https://www.youtube.com/watch?v=ZNsPYmkSPeI">Mening yoqtirgan qo'shig'im</a>
+  </div>
+</body>
+</html>
